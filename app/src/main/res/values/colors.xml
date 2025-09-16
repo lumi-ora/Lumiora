@@ -1,0 +1,21 @@
+<!-- res/values/colors.xml -->
+<resources>
+    <color name="primary">#6750A4</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <color name="secondary">#00BFA6</color>
+    <color name="accent">#FFB300</color>
+
+    <color name="bg">#F8F9FB</color>
+    <color name="card_bg">#FFFFFF</color>
+
+    <!-- অপশন স্টেট -->
+    <color name="option_normal">#F1F5F9</color>
+    <color name="option_selected">#DDE7FF</color>
+    <color name="option_correct">#C8F7DC</color>
+    <color name="option_wrong">#FFE1E1</color>
+    <color name="option_stroke">#D0D8E3</color>
+
+    <color name="text_primary">#1F2937</color>
+    <color name="text_muted">#6B7280</color>
+</resources>

@@ -1,0 +1,4 @@
+<!-- res/drawable/btn_gradient_ripple.xml -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="#1FFFFFFF">
+    <item android:drawable="@drawable/btn_gradient"/>
+</ripple>

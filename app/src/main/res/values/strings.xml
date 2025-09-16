@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Lumiora</string>
+    <string name="login_title">Lumiora — Login</string>
+    <string name="hint_email">ইমেইল</string>
+    <string name="hint_password">পাসওয়ার্ড</string>
+    <string name="btn_login">লগইন</string>
+    <string name="btn_register">রেজিস্টার</string>
+</resources>
